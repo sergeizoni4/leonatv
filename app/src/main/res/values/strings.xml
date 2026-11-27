@@ -1,0 +1,154 @@
+<resources>
+    <string name="app_name">Leona TV</string>
+    <string name="browse_title">Телевидение</string>
+    <string name="related_movies">Related Videos</string>
+    <string name="grid_view">Grid View</string>
+    <string name="error_fragment">Error Fragment</string>
+    <string name="personal_settings">Personal Settings</string>
+    <string name="watch_trailer_1">Watch trailer</string>
+    <string name="watch_trailer_2">FREE</string>
+    <string name="rent_1">Rent By Day</string>
+    <string name="rent_2">From $1.99</string>
+    <string name="buy_1">Buy and Own</string>
+    <string name="buy_2">AT $9.99</string>
+    <string name="movie">Movie</string>
+
+    <!-- Channels -->
+    <string name="channels_default_group">Телеканалы</string>
+    <string name="channels_row_title">Каналы</string>
+    <string name="channels_loading">Загрузка каналов…</string>
+    <string name="channels_error">Не удалось загрузить плейлист. Проверьте адрес в настройках.</string>
+    <string name="channels_error_short">Ошибка загрузки.\nНажмите, чтобы повторить</string>
+    <string name="channels_empty">Плейлист пуст.\nНажмите, чтобы обновить</string>
+    <string name="channels_offline">Нет каналов</string>
+
+    <!-- Modern main screen -->
+    <string name="header_subtitle">Прямой эфир · %1$s</string>
+    <string name="action_refresh">Обновить список каналов</string>
+    <string name="action_settings">Настройки</string>
+    <string name="action_retry">Повторить</string>
+    <string name="playback_live">Прямой эфир</string>
+    <plurals name="channels_count">
+        <item quantity="one">%d канал</item>
+        <item quantity="few">%d канала</item>
+        <item quantity="many">%d каналов</item>
+        <item quantity="other">%d каналов</item>
+    </plurals>
+
+
+    <!-- Preferences row -->
+    <string name="preferences_header">НАСТРОЙКИ</string>
+    <string name="menu_settings">Настройки</string>
+    <string name="menu_refresh">Обновить список каналов</string>
+    <string name="menu_title">Меню</string>
+
+
+    <!-- Settings screen -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_description">Плейлист, масштаб видео и автозапуск при включении ТВ.</string>
+    <string name="settings_playlist_url">Адрес плейлиста</string>
+    <string name="settings_playlist_url_edit">Адрес M3U-плейлиста</string>
+    <string name="settings_playlist_url_hint">Ссылка на M3U-плейлист</string>
+    <string name="settings_autostart">Автозапуск при включении ТВ</string>
+    <string name="settings_autostart_on">Включён</string>
+    <string name="settings_autostart_off">Выключен</string>
+    <string name="settings_reset_url">Сбросить адрес по умолчанию</string>
+    <string name="settings_reset_url_description">Вернуть стандартный адрес плейлиста</string>
+    <string name="settings_done">Готово</string>
+    <string name="settings_save">Сохранить</string>
+    <string name="settings_cancel">Отмена</string>
+    <string name="settings_hint">OK — изменить · Назад — выйти</string>
+    <string name="settings_about">О программе</string>
+    <string name="settings_about_description">Версия %1$s · %2$s</string>
+    <string name="settings_url_invalid">Адрес должен начинаться с http:// или https://</string>
+    <string name="settings_url_reset">Адрес сброшен</string>
+    <string name="settings_url_saved">Адрес сохранён. Чтобы загрузить с него каналы, нажмите «Обновить» на главном экране</string>
+
+    <!-- About screen -->
+    <string name="app_developer">ABZSoft</string>
+    <string name="about_title">О программе</string>
+    <string name="about_description">Приложение для просмотра IPTV-каналов на Android TV. Плейлист, масштаб картинки и запуск настраиваются в этом разделе.</string>
+    <string name="about_version_label">Версия</string>
+    <string name="about_developer_label">Разработчик</string>
+    <string name="about_package_label">Пакет</string>
+    <string name="about_close">Закрыть</string>
+    <string name="about_version_unknown">неизвестно</string>
+    <string name="settings_overlay_needed">Для автозапуска разрешите приложению показываться поверх других приложений</string>
+    <string name="settings_resume_last">Продолжать с последнего канала</string>
+    <string name="settings_resume_last_on">При запуске открывается последний канал</string>
+    <string name="settings_resume_last_off">При запуске открывается список каналов</string>
+
+    <!-- Player settings -->
+    <string name="settings_video_scale">Масштаб видео</string>
+    <string name="settings_scale_description">Как вписывать картинку в экран</string>
+    <string name="scale_fit">По размеру</string>
+    <string name="scale_zoom">Заполнить экран</string>
+    <string name="scale_stretch">Растянуть</string>
+    <string name="scale_changed">Масштаб: %1$s</string>
+
+    <!-- Channel list (saved locally) -->
+    <string name="channels_list_empty">Список каналов пуст. Добавьте каналы в редакторе или загрузите их с адреса плейлиста.</string>
+    <string name="channels_import_failed">Не удалось загрузить плейлист: %1$s</string>
+    <string name="import_confirm_title">Загрузить каналы с адреса?</string>
+    <string name="import_confirm_message">Сохранённый список и все ваши изменения будут заменены каналами из плейлиста:\n%1$s</string>
+    <string name="import_confirm_action">Загрузить</string>
+    <string name="menu_editor">Редактировать каналы</string>
+
+    <!-- Channel editor -->
+    <string name="editor_title">Редактор каналов</string>
+    <string name="editor_subtitle_saved">%1$s · все изменения сохранены</string>
+    <string name="editor_subtitle_dirty">%1$s · есть несохранённые изменения</string>
+    <string name="editor_add">Добавить</string>
+    <string name="editor_save">Сохранить изменения</string>
+    <string name="editor_saved">Изменения сохранены</string>
+    <string name="editor_discard">Не сохранять</string>
+    <string name="editor_empty">Каналов нет.\nНажмите «Добавить», чтобы создать канал.</string>
+    <string name="editor_hint">OK — действия с каналом · Назад — выйти</string>
+    <string name="editor_import_failed">Не удалось загрузить плейлист: %1$s</string>
+    <string name="editor_unsaved_title">Сохранить изменения?</string>
+    <string name="editor_unsaved_message">В списке каналов есть несохранённые изменения.</string>
+    <string name="editor_new_channel">Новый канал</string>
+    <string name="editor_edit_channel">Изменить канал</string>
+    <string name="editor_apply">Готово</string>
+    <string name="editor_action_edit">Изменить</string>
+    <string name="editor_action_up">Переместить вверх</string>
+    <string name="editor_action_down">Переместить вниз</string>
+    <string name="editor_action_delete">Удалить</string>
+    <string name="editor_delete_title">Удалить канал?</string>
+    <string name="editor_delete_message">«%1$s» будет удалён из списка после сохранения изменений.</string>
+    <string name="editor_field_title">Название</string>
+    <string name="editor_field_title_hint">Например, Первый канал</string>
+    <string name="editor_field_url">Адрес потока</string>
+    <string name="editor_field_url_hint">http://…/stream.m3u8</string>
+    <string name="editor_field_group">Группа</string>
+    <string name="editor_field_group_hint">Необязательно</string>
+    <string name="editor_field_logo">Логотип</string>
+    <string name="editor_field_logo_hint">Ссылка на картинку, необязательно</string>
+    <string name="editor_error_title">Укажите название канала</string>
+    <string name="editor_error_url">Укажите адрес потока</string>
+    <string name="editor_error_url_scheme">Адрес должен начинаться со схемы, например http://</string>
+
+    <!-- Settings: channel list -->
+    <string name="settings_channels">Список каналов</string>
+    <string name="settings_channels_description">Добавить, изменить, упорядочить или удалить каналы</string>
+    <string name="settings_prune">Убрать неактивные каналы</string>
+    <string name="settings_prune_description">Проверить каждый канал и оставить только доступные</string>
+
+    <!-- Inactive channel cleanup -->
+    <string name="prune_title">Проверка каналов</string>
+    <string name="prune_preparing">Получаем список каналов…</string>
+    <string name="prune_progress">Проверено %1$d из %2$d</string>
+    <string name="prune_counts">Доступно: %1$d · Недоступно: %2$d</string>
+    <string name="prune_done">Удалено каналов: %1$d</string>
+    <string name="prune_done_detail">Осталось доступных: %1$d. Список сохранён.</string>
+    <string name="prune_nothing">Все каналы доступны</string>
+    <string name="prune_nothing_detail">Проверено каналов: %1$d. Ничего не удалено.</string>
+    <string name="prune_all_dead">Ни один канал не ответил</string>
+    <string name="prune_all_dead_detail">Похоже, нет подключения к сети. Список не изменён.</string>
+    <string name="prune_empty">Список каналов пуст</string>
+    <string name="prune_failed">Не удалось получить список: %1$s</string>
+
+    <!-- Error messages -->
+    <string name="error_fragment_message">An error occurred</string>
+    <string name="dismiss_error">Dismiss</string>
+</resources>

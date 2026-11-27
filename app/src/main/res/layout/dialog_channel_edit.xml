@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_dialog"
+        android:orientation="vertical"
+        android:paddingStart="28dp"
+        android:paddingTop="26dp"
+        android:paddingEnd="28dp"
+        android:paddingBottom="22dp">
+
+        <TextView
+            android:id="@+id/edit_dialog_title"
+            style="@style/Leonatv.Text.Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="Новый канал" />
+
+        <TextView
+            style="@style/Leonatv.Text.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="6dp"
+            android:text="@string/editor_field_title" />
+
+        <EditText
+            android:id="@+id/input_title"
+            style="@style/Leonatv.Field"
+            android:hint="@string/editor_field_title_hint"
+            android:imeOptions="actionNext|flagNoExtractUi"
+            android:inputType="textCapSentences" />
+
+        <TextView
+            style="@style/Leonatv.Text.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="6dp"
+            android:text="@string/editor_field_url" />
+
+        <EditText
+            android:id="@+id/input_url"
+            style="@style/Leonatv.Field"
+            android:hint="@string/editor_field_url_hint"
+            android:imeOptions="actionNext|flagNoExtractUi"
+            android:inputType="textUri" />
+
+        <TextView
+            style="@style/Leonatv.Text.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="6dp"
+            android:text="@string/editor_field_group" />
+
+        <EditText
+            android:id="@+id/input_group"
+            style="@style/Leonatv.Field"
+            android:hint="@string/editor_field_group_hint"
+            android:imeOptions="actionNext|flagNoExtractUi"
+            android:inputType="textCapSentences" />
+
+        <TextView
+            style="@style/Leonatv.Text.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="6dp"
+            android:text="@string/editor_field_logo" />
+
+        <EditText
+            android:id="@+id/input_logo"
+            style="@style/Leonatv.Field"
+            android:hint="@string/editor_field_logo_hint"
+            android:imeOptions="actionDone|flagNoExtractUi"
+            android:inputType="textUri" />
+
+        <TextView
+            android:id="@+id/edit_error"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textColor="@color/status_error"
+            android:textSize="13sp"
+            android:visibility="gone"
+            tools:text="Укажите адрес потока"
+            tools:visibility="visible" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/button_edit_cancel"
+                style="@style/Leonatv.Button.Ghost"
+                android:layout_marginEnd="12dp"
+                android:text="@string/settings_cancel" />
+
+            <TextView
+                android:id="@+id/button_edit_apply"
+                style="@style/Leonatv.Button.Primary"
+                android:text="@string/editor_apply" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Shared text and button styles, following the Monst template:
+    bold headings, blueGray body text, rounded-xl buttons with a blue-500 primary.
+-->
+<resources>
+
+    <style name="Leonatv" />
+
+    <style name="Leonatv.Text" />
+
+    <style name="Leonatv.Text.Title">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">19sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Leonatv.Text.Body">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <style name="Leonatv.Text.Label">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.12</item>
+    </style>
+
+    <style name="Leonatv.Field">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_field</item>
+        <item name="android:importantForAutofill">no</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:minHeight">50dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingTop">13dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingBottom">13dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_monogram</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Leonatv.Button">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:focusableInTouchMode">true</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minWidth">128dp</item>
+        <item name="android:paddingStart">22dp</item>
+        <item name="android:paddingTop">11dp</item>
+        <item name="android:paddingEnd">22dp</item>
+        <item name="android:paddingBottom">11dp</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="Leonatv.Button.Primary">
+        <item name="android:background">@drawable/bg_pill_button</item>
+        <item name="android:textColor">@color/retry_button_text</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Leonatv.Button.Ghost">
+        <item name="android:background">@drawable/bg_pill_ghost</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+</resources>
