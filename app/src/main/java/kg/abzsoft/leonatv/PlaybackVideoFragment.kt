@@ -137,6 +137,19 @@ class PlaybackVideoFragment : VideoSupportFragment() {
         if (loading) manager.show() else manager.hide()
     }
 
+    /**
+     * Leanback starts the auto-hide timer on resume (pause -> play) only when the fragment
+     * view has focus. After tapping the play button on a touch screen it has none, so the
+     * controls stayed on screen forever. Start the hide timer ourselves in that case.
+     */
+    override fun setControlsOverlayAutoHideEnabled(enabled: Boolean) {
+        val changed = enabled != isControlsOverlayAutoHideEnabled
+        super.setControlsOverlayAutoHideEnabled(enabled)
+        if (changed && enabled && isResumed && view?.hasFocus() != true) {
+            tickle()
+        }
+    }
+
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
         view.post { applyVideoScaling() }
